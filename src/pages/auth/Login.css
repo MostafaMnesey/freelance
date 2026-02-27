@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+
+/* ===== Complex gradients that can't be expressed inline in Tailwind ===== */
+
+/* Left panel solid color based on user request */
+.left-panel-bg {
+  background-color: #eee5ca;
+}
+
+/* Left panel radial overlay */
+.left-panel-overlay {
+  background: radial-gradient(ellipse at 25% 15%,
+      rgba(255, 255, 255, 0.12) 0%,
+      transparent 55%),
+    radial-gradient(ellipse at 75% 85%,
+      rgba(181, 151, 90, 0.06) 0%,
+      transparent 45%);
+}
+
+/* Right panel left-edge glow line */
+.right-edge-glow {
+  background: rgba(238, 229, 202, 0.4);
+}
+
+/* Card top shimmer bar */
+.shimmer-bar {
+  background: linear-gradient(90deg, #b5975a, #d4b87a, #b5975a);
+  background-size: 200% auto;
+}
+
+/* Login button gradient */
+.btn-gold-gradient {
+  background: linear-gradient(135deg, #c9a94e 0%, #b5975a 50%, #a88f4c 100%);
+}
+
+/* Button shine overlay */
+.btn-shine {
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.18),
+      transparent);
+}
